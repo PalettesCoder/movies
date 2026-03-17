@@ -118,7 +118,7 @@ export default function App() {
       <div className={`back-to-top ${backVisible ? 'visible' : ''}`} onClick={scrollTop}>
         <svg width="52" height="52" viewBox="0 0 52 52">
           <circle cx="26" cy="26" r="24" stroke="rgba(255,255,255,0.1)" strokeWidth="1.5" fill="none" />
-          <circle ref={progressRef} cx="26" cy="26" r="24" stroke="rgb(203,54,15)" strokeWidth="2" fill="none" />
+          <circle ref={progressRef} cx="26" cy="26" r="24" stroke="rgb(255,114,53)" strokeWidth="2" fill="none" />
         </svg>
         <span className="top-label">TOP</span>
       </div>
@@ -126,11 +126,11 @@ export default function App() {
       {/* ── Header ─────────────────────────────────── */}
       <header className={`site-header ${headerScrolled ? 'scrolled' : ''}`}>
         <a href="#" className="site-logo">
-          ST<div className="logo-o" />TAGE
+          HA<div className="logo-o" />RSHA
         </a>
         <nav className="site-nav">
           <a href="#" className="active">Home</a>
-          <a href="#works">Portfolio</a>
+          <a href="#works">Work</a>
           <a href="#about">About</a>
           <a href="#services">Services</a>
           <a href="#contact">Contact</a>
@@ -145,61 +145,62 @@ export default function App() {
       {/*  HERO                                       */}
       {/* ════════════════════════════════════════════ */}
       <section className="hero container">
-        <div className="hero-bg-text">STOTAGE&nbsp;CINEMA</div>
+        <div className="hero-bg-text">HARSHA&nbsp;ROYAL</div>
 
         {/* Left – portrait */}
         <div className="hero-left">
           <div className="hero-left-img">
-            <img src="/images/filmmaker.png" alt="Filmmaker" className="parallax" />
-            <div className="hero-badge">SINCE<br />2014</div>
+            <img src="/images/harsha-hero.png" alt="Harsha Royal" className="parallax" 
+                 onError={(e) => { e.target.src = 'https://harsharoyal.in/assets/images/harsha-royal.webp'; }} />
+            <div className="hero-badge">EXP.<br />3+ YRS</div>
           </div>
           <div className="hero-stats reveal reveal-delay-2">
             <div className="hero-stat">
-              <div className="hero-stat-num">150+</div>
+              <div className="hero-stat-num">20+</div>
               <div className="hero-stat-label">Projects done</div>
             </div>
             <div className="hero-stat">
-              <div className="hero-stat-num">12</div>
-              <div className="hero-stat-label">Awards won</div>
+              <div className="hero-stat-num">98%</div>
+              <div className="hero-stat-label">Framer skill</div>
             </div>
             <div className="hero-stat">
-              <div className="hero-stat-num">8K</div>
-              <div className="hero-stat-label">Resolution</div>
+              <div className="hero-stat-num">UX</div>
+              <div className="hero-stat-label">Driven Design</div>
             </div>
           </div>
         </div>
 
         {/* Right – intro */}
         <div className="hero-right">
-          <div className="hero-label">Cinematic Director</div>
+          <div className="hero-label">UI Developer & Product Designer</div>
           <h1 className="hero-title">
-            <span className="hero-title-word">Hi!&nbsp;I'm&nbsp;</span>
-            <span className="hero-title-word accent">Stotage</span>
+            <span className="hero-title-word">Hey!&nbsp;I’m&nbsp;</span>
+            <span className="hero-title-word accent">Harsha</span>
             <br />
-            <span className="hero-title-word">Professional</span>
+            <span className="hero-title-word">Building&nbsp;Brand</span>
             <br />
-            <span className="hero-title-word">Filmmaker</span>
+            <span className="hero-title-word">Experiences</span>
           </h1>
           <p className="hero-desc">
-            Based in Los Angeles, we are a collective of directors and cinematographers dedicated to
-            high-end cinematic storytelling. Every frame tells your story.
+            I turn complex ideas into clean, scalable digital experiences. 
+            Blending design intuition with front-end precision for human-centered interfaces.
           </p>
           <div className="hero-actions">
             <a href="#works" className="btn-primary">
-              View Showreel <ArrowUpRight size={16} />
+              View Work <ArrowUpRight size={16} />
             </a>
-            <a href="#about" className="btn-secondary">
+            <a href="https://harsharoyal.in/resume.html" target="_blank" className="btn-secondary">
               <span className="play-icon"><Play size={14} fill="currentColor" /></span>
-              Our Journey
+              Read Resume
             </a>
           </div>
         </div>
 
         {/* Floating social */}
         <div className="hero-social">
-          <a href="#">Instagram</a>
-          <a href="#">Twitter</a>
-          <a href="#">Vimeo</a>
+          <a href="https://linkedin.com/in/palettescoder">LinkedIn</a>
+          <a href="https://behance.net/palettescoder">Behance</a>
+          <a href="https://medium.com/@palettescoder">Medium</a>
         </div>
       </section>
 
@@ -208,8 +209,8 @@ export default function App() {
       {/* ════════════════════════════════════════════ */}
       <div className="marquee-section">
         <div className="marquee-track">
-          {['Creative Works', 'Cinematic Vision', '8K Production', 'Anamorphic Lenses', 'Color Grading', 'Visual Storytelling',
-            'Creative Works', 'Cinematic Vision', '8K Production', 'Anamorphic Lenses', 'Color Grading', 'Visual Storytelling']
+          {['Product Design', 'UI Development', 'UX Strategy', 'Framer Expert', 'Webflow', 'React.js', 'Brand Identity', 'Motion Graphics',
+            'Product Design', 'UI Development', 'UX Strategy', 'Framer Expert', 'Webflow', 'React.js', 'Brand Identity', 'Motion Graphics']
             .map((t, i) => (
               <span key={i} className="marquee-item">
                 {t}<span className="marquee-dot"> • </span>
@@ -219,36 +220,37 @@ export default function App() {
       </div>
 
       {/* ════════════════════════════════════════════ */}
-      {/*  CREATIVE WORKS                             */}
+      {/*  SELECTED WORKS                             */}
       {/* ════════════════════════════════════════════ */}
       <section className="section container" id="works">
         <div className="works-header">
           <div>
-            <div className="section-eyebrow reveal">Portfolio</div>
+            <div className="section-eyebrow reveal">Selected Works</div>
             <h2 className="section-title reveal reveal-delay-1">
-              Creative<br /><span className="dim">Creations</span>
+              Digital<br /><span className="dim">Masterpieces</span>
             </h2>
           </div>
           <div className="reveal reveal-delay-2">
             <p className="works-subtext">
-              We push the boundaries of cinematic storytelling — each project is crafted with obsessive
-              attention to light, composition, and emotion.
+              I blend aesthetics with functionality. Each project is a deep dive into user behavior
+              and brand storytelling, delivered with pixel-perfect precision.
             </p>
-            <a href="#" className="works-link">All Projects <ArrowRight size={14} /></a>
+            <a href="https://behance.net/palettescoder" target="_blank" className="works-link">All Projects <ArrowRight size={14} /></a>
           </div>
         </div>
 
         <div className="works-grid">
           {[
-            { img: '/images/filmmaker.png',     num: '01', title: 'Moody Portraits',  cat: 'Cinematic Docs' },
-            { img: '/images/movie_set.png',     num: '02', title: 'Urban Geometry',   cat: 'Commercial' },
-            { img: '/images/projector.png',     num: '03', title: 'Ethereal Light',   cat: 'Fine Art Film' },
-            { img: '/images/sci_fi_landscape.png', num: '04', title: 'Dark Cosmos', cat: 'Sci-Fi Feature' },
+            { img: 'https://harsharoyal.in/assets/images/bajaj-pay.webp', num: '01', title: 'Bajaj Pay', cat: 'App & Web Design' },
+            { img: 'https://harsharoyal.in/assets/images/intel.webp', num: '02', title: 'Intel Chat Bots', cat: 'AI Interface Design' },
+            { img: 'https://harsharoyal.in/assets/images/wsp.webp', num: '03', title: 'WSP Global', cat: 'Design System / Webflow' },
+            { img: 'https://harsharoyal.in/assets/images/atelier.webp', num: '04', title: 'Atelier UI', cat: 'Luxury Web Experience' },
           ].map((w, i) => (
             <div className="work-item reveal" key={i} style={{ transitionDelay: `${i * 0.12}s` }}>
               <span className="work-num">{w.num}</span>
               <div className="work-img">
-                <img src={w.img} alt={w.title} className="parallax" />
+                <img src={w.img} alt={w.title} className="parallax" 
+                     onError={(e) => { e.target.src = `https://picsum.photos/800/1000?random=${i}`; }} />
               </div>
               <div className="work-overlay">
                 <div className="work-info">
@@ -269,44 +271,47 @@ export default function App() {
           {/* Images left */}
           <div className="about-imgs reveal">
             <div className="about-img-main">
-              <img src="/images/movie_set.png" alt="Set" className="parallax" />
+              <img src="https://harsharoyal.in/assets/images/about-bg.webp" alt="Design Process" className="parallax"
+                   onError={(e) => { e.target.src = 'https://picsum.photos/1200/800?grayscale'; }} />
             </div>
             <div className="about-img-sm reveal reveal-delay-1">
-              <img src="/images/filmmaker.png" alt="Director" />
+              <img src="https://harsharoyal.in/assets/images/sketch.webp" alt="Sketching"
+                   onError={(e) => { e.target.src = 'https://picsum.photos/600/800?random=1'; }} />
             </div>
             <div className="about-img-sm reveal reveal-delay-2">
-              <img src="/images/projector.png" alt="Projector" />
+              <img src="https://harsharoyal.in/assets/images/prototype.webp" alt="Prototype"
+                   onError={(e) => { e.target.src = 'https://picsum.photos/600/800?random=2'; }} />
             </div>
           </div>
 
           {/* Text right */}
           <div className="about-text">
-            <div className="section-eyebrow reveal">About the Studio</div>
+            <div className="section-eyebrow reveal">The Vision</div>
             <h2 className="section-title reveal reveal-delay-1">
               Behind the<br />
-              <span className="italic dim">journey</span>
+              <span className="italic dim">mindset</span>
             </h2>
             <p className="about-desc reveal reveal-delay-2">
-              We started as a group of film students with a single shared dream: to bring cinematic
-              quality to every story worth telling. Today, Stotage is an award-winning production
-              house working with brands and creators across the globe.
+              I’m building experiences & brands that people remember. 
+              From low-fi sketches to production-ready components, I bridge the gap between 
+              aesthetics and code.
             </p>
             <p className="about-desc reveal reveal-delay-3" style={{ marginTop: '-8px' }}>
-              Our directors, cinematographers, and colorists are united by an obsession with the craft —
-              from the first location scout to the final color grade.
+              Specialized in blending design intuition with front-end precision for human-centered 
+              interfaces. I believe that design imagines, but development creates.
             </p>
             <div className="about-nums reveal reveal-delay-4">
               <div className="about-num">
-                <h4>150<span style={{ color: 'rgb(203,54,15)' }}>+</span></h4>
+                <h4>20<span style={{ color: '#FF7235' }}>+</span></h4>
                 <span>Projects</span>
               </div>
               <div className="about-num">
-                <h4>12</h4>
-                <span>Awards</span>
+                <h4>3<span style={{ color: '#FF7235' }}>+</span></h4>
+                <span>Years Exp</span>
               </div>
               <div className="about-num">
-                <h4>8K</h4>
-                <span>Resolution</span>
+                <h4>100%</h4>
+                <span>Quality</span>
               </div>
             </div>
           </div>
@@ -314,25 +319,25 @@ export default function App() {
       </section>
 
       {/* ════════════════════════════════════════════ */}
-      {/*  MAGICAL SOLUTIONS (Services)              */}
+      {/*  SERVICES / SOLUTIONS                       */}
       {/* ════════════════════════════════════════════ */}
       <section className="magic-section section container" id="services">
-        <div className="magic-bg-text">Magical Solutions</div>
+        <div className="magic-bg-text">Digital Solutions</div>
         <div className="section-eyebrow reveal" style={{ justifyContent: 'center', marginBottom: 16 }}>
-          What We Do
+          My Expertise
         </div>
         <h2 className="section-title reveal reveal-delay-1" style={{ textAlign: 'center', marginBottom: 64 }}>
-          Magical<br /><span className="accent">Solutions</span>
+          Design &amp;<br /><span className="accent">Development</span>
         </h2>
 
         <div className="services-grid">
           {[
-            { icon: <Camera   size={22} />, title: 'Film Production',   desc: 'End-to-end production for features, documentaries, and branded content.' },
-            { icon: <Video    size={22} />, title: 'Commercial Ads',    desc: 'High-concept commercial filmmaking with a cinematic edge.' },
-            { icon: <Monitor  size={22} />, title: 'Color Grading',     desc: 'Professional DaVinci Resolve grading in our dedicated suite.' },
-            { icon: <Film     size={22} />, title: 'Music Videos',      desc: 'Visual storytelling that amplifies your sound and brand.' },
-            { icon: <Layers   size={22} />, title: 'VFX & Compositing', desc: 'From subtle clean-ups to full CG environments.' },
-            { icon: <Zap      size={22} />, title: 'Motion Graphics',   desc: 'Dynamic graphics, titles, and branded animations.' },
+            { icon: <Monitor  size={22} />, title: 'Web Design',      desc: 'Responsive layouts, visual and interaction design that converts.' },
+            { icon: <Layers   size={22} />, title: 'UI/UX Design',    desc: 'Wireframing, prototyping, and accessibility-focused interactions.' },
+            { icon: <Zap      size={22} />, title: 'App Design',      desc: 'Mobile-first design systems for modern iOS and Android platforms.' },
+            { icon: <Camera   size={22} />, title: 'Brand Design',    desc: 'Logos, style guides, and brand strategy for startups.' },
+            { icon: <Video    size={22} />, title: 'No-Code Dev',     desc: 'Utilizing tools like Framer and Webflow for rapid deployment.' },
+            { icon: <Film     size={22} />, title: 'Motion Design',   desc: 'Dynamic graphics, titles, and branded animations for digital products.' },
           ].map((s, i) => (
             <div className="service-card reveal" key={i} style={{ transitionDelay: `${i * 0.08}s` }}>
               <div className="service-icon">{s.icon}</div>
@@ -345,29 +350,43 @@ export default function App() {
       </section>
 
       {/* ════════════════════════════════════════════ */}
-      {/*  TEAM / BEHIND THE FACES                   */}
+      {/*  TESTIMONIALS                               */}
       {/* ════════════════════════════════════════════ */}
-      <section className="section container">
+      <section className="section container" id="testimonial">
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 64 }}>
           <div>
-            <div className="section-eyebrow reveal">The Crew</div>
+            <div className="section-eyebrow reveal">Kind Words</div>
             <h2 className="section-title reveal reveal-delay-1">
-              Behind the<br />
-              <span className="dim italic">faces</span>
+              What they<br />
+              <span className="dim italic">say</span>
             </h2>
           </div>
-          <a href="#" className="works-link reveal reveal-delay-2">All Members <ArrowRight size={14} /></a>
         </div>
 
         <div className="team-grid">
           {[
-            { img: '/images/filmmaker.png',     name: 'Marcus Reed',    role: 'Director / Cinematographer' },
-            { img: '/images/portrait.png',      name: 'Elena Vance',    role: 'Creative Director' },
-            { img: '/images/projector.png',     name: 'James Kurosawa', role: 'Colorist / Post Supervisor' },
+            { 
+              img: 'https://i.pravatar.cc/300?u=nitin', 
+              name: 'Nitin Gupta', 
+              role: 'CEO @ Bajaj Pay',
+              text: "Working with Harsha was seamless. The work came out fast, modern, and easy to update—exactly what we needed."
+            },
+            { 
+              img: 'https://i.pravatar.cc/300?u=daniel', 
+              name: 'Daniel Ruiz', 
+              role: 'Head of Product @ Tempo App',
+              text: "The website came out fast, modern, and easy to update. Harsha has a great eye for detail and interaction."
+            },
+            { 
+              img: 'https://i.pravatar.cc/300?u=sophia', 
+              name: 'Sophia Lee', 
+              role: 'Co-Founder @ Horizon Finance',
+              text: "Harsha shaped our vision into a strong brand... gave our startup the professional edge we needed."
+            },
           ].map((t, i) => (
             <div className="team-card reveal" key={i} style={{ transitionDelay: `${i * 0.15}s` }}>
-              <div className="team-img">
-                <img src={t.img} alt={t.name} />
+              <div className="team-img" style={{ height: 200, padding: 20, background: 'var(--bg-alt)', display: 'flex', alignItems: 'center' }}>
+                <p style={{ fontStyle: 'italic', fontSize: '14px', lineHeight: 1.6 }}>"{t.text}"</p>
               </div>
               <div className="team-info">
                 <h3>{t.name}</h3>
@@ -379,51 +398,20 @@ export default function App() {
       </section>
 
       {/* ════════════════════════════════════════════ */}
-      {/*  AWARDS                                     */}
-      {/* ════════════════════════════════════════════ */}
-      <section className="section container">
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: 64 }}>
-          <div>
-            <div className="section-eyebrow reveal">Recognition</div>
-            <h2 className="section-title reveal reveal-delay-1">
-              Awards &amp;<br />
-              <span className="dim">Honors</span>
-            </h2>
-          </div>
-        </div>
-
-        <div className="awards-list">
-          {[
-            { title: 'CANNES LIONS',      year: '2025', cat: 'Gold Lion — Film Craft' },
-            { title: 'BERLINALE',         year: '2024', cat: 'Silver Bear — Cinematography' },
-            { title: 'VIMEO STAFF PICK',  year: '2024', cat: 'Best Documentary of the Year' },
-            { title: 'SUNDANCE',          year: '2023', cat: 'Special Jury Prize' },
-            { title: 'VENICE BIENNALE',   year: '2022', cat: 'Golden Lion — Short Film' },
-          ].map((a, i) => (
-            <div className="award-row reveal" key={i} style={{ transitionDelay: `${i * 0.08}s` }}>
-              <div className="award-title">{a.title}</div>
-              <div className="award-year">{a.year}</div>
-              <div className="award-cat">{a.cat}</div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ════════════════════════════════════════════ */}
       {/*  CTA                                        */}
       {/* ════════════════════════════════════════════ */}
       <section className="cta-section" id="contact">
-        <div className="cta-bg-text">Let's direct</div>
+        <div className="cta-bg-text">Let's build</div>
         <h2 className="cta-text reveal">
           YOUR NEXT<br />
-          <span className="accent">MASTERPIECE.</span>
+          <span className="accent">EXPERIENCE.</span>
         </h2>
         <div style={{ display: 'flex', gap: 16, justifyContent: 'center', position: 'relative', zIndex: 1 }}>
-          <a href="mailto:studio@stotage.com" className="btn-primary reveal reveal-delay-1">
-            Start a Project <ArrowUpRight size={16} />
+          <a href="mailto:palettescoder@gmail.com" className="btn-primary reveal reveal-delay-1">
+            Let's Talk <ArrowUpRight size={16} />
           </a>
-          <a href="mailto:studio@stotage.com" className="btn-secondary reveal reveal-delay-2" style={{ color: 'rgba(255,255,255,0.6)' }}>
-            <Mail size={18} /> studio@stotage.com
+          <a href="mailto:palettescoder@gmail.com" className="btn-secondary reveal reveal-delay-2" style={{ color: 'rgba(255,255,255,0.6)' }}>
+            <Mail size={18} /> palettescoder@gmail.com
           </a>
         </div>
       </section>
@@ -435,48 +423,47 @@ export default function App() {
         <div className="footer-top">
           <div className="footer-brand">
             <div className="footer-logo site-logo footer-logo">
-              ST<div className="logo-o" />TAGE
+              HA<div className="logo-o" />RSHA
             </div>
-            <p>An award-winning cinematic production house. We tell stories that move people — across screens, stages, and borders.</p>
+            <p>UI Developer & Product Designer focused on building clean, scalable digital experiences and memorable brands.</p>
             <div className="footer-socials">
-              {['ig', 'tw', 'yt', 'li'].map(s => (
-                <a key={s} href="#">{s.toUpperCase()}</a>
-              ))}
+              <a href="https://linkedin.com/in/palettescoder" target="_blank">LI</a>
+              <a href="https://behance.net/palettescoder" target="_blank">BE</a>
+              <a href="https://medium.com/@palettescoder" target="_blank">ME</a>
             </div>
           </div>
           <div className="footer-col">
             <h4>Menu</h4>
             <ul>
               <li><a href="#">Home</a></li>
-              <li><a href="#">Portfolio</a></li>
-              <li><a href="#">About</a></li>
-              <li><a href="#">Services</a></li>
-              <li><a href="#">Contact</a></li>
+              <li><a href="#works">Work</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#contact">Contact</a></li>
             </ul>
           </div>
           <div className="footer-col">
-            <h4>Categories</h4>
+            <h4>Expertise</h4>
             <ul>
-              <li><a href="#">Film Production</a></li>
-              <li><a href="#">Commercials</a></li>
-              <li><a href="#">Music Videos</a></li>
-              <li><a href="#">Documentary</a></li>
-              <li><a href="#">Motion Graphics</a></li>
+              <li><a href="#">UI/UX Design</a></li>
+              <li><a href="#">App Development</a></li>
+              <li><a href="#">Product Strategy</a></li>
+              <li><a href="#">No-Code Solutions</a></li>
+              <li><a href="#">Brand Identity</a></li>
             </ul>
           </div>
           <div className="footer-col">
-            <h4>Studio</h4>
+            <h4>Contact</h4>
             <ul>
-              <li><a href="#">Los Angeles, CA</a></li>
-              <li><a href="#">Paris, France</a></li>
-              <li><a href="#">studio@stotage.com</a></li>
-              <li><a href="#">+1 (310) 555 0192</a></li>
+              <li><a href="#">India (Remote)</a></li>
+              <li><a href="mailto:palettescoder@gmail.com">palettescoder@gmail.com</a></li>
+              <li><a href="https://harsharoyal.in/freelance.html">Book a Session</a></li>
             </ul>
           </div>
         </div>
 
         <div className="footer-meta">
-          <span>© 2026 Stotage Cinema. All rights reserved.</span>
+          <span>© 2026 Harsha Royal. Built with React & GSAP.</span>
           <div style={{ display: 'flex', gap: 32 }}>
             <a href="#">Privacy Policy</a>
             <a href="#">Terms of Service</a>
@@ -484,7 +471,7 @@ export default function App() {
         </div>
 
         <div className="footer-bottom">
-          <div className="footer-big-text">STOTAGE</div>
+          <div className="footer-big-text">HARSHA ROYAL</div>
         </div>
       </footer>
     </>
